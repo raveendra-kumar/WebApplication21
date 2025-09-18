@@ -1,0 +1,41 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="default.master.cs" Inherits="WebApplication21._default" %>
+
+<%@ Register Src="~/header.ascx" TagName="myhead" TagPrefix="asp" %>
+<%@ Register Src="~/footer.ascx" TagName="myfoot" TagPrefix="asp" %>
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <table>
+                <tr>
+
+                    <td>
+                        <asp:myhead id="aa" runat="server"></asp:myhead>
+                    </td>
+                </tr>
+                <tr>
+
+                    <td>
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </td>
+                </tr>
+                <tr>
+
+                    <td>
+                        <asp:myfoot id="ab" runat="server"></asp:myfoot>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </form>
+</body>
+</html>
